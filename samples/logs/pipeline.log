@@ -1,0 +1,125 @@
+[INFO] 2026-08-12 17:04:42 | news_pipeline | 뉴스 수집 시작: method=rss, limit=20
+[INFO] 2026-08-12 17:04:42 | news_pipeline | RSS 수집 시작: source=etnews_ai, url=http://rss.etnews.com/04046.xml
+[INFO] 2026-08-12 17:04:42 | news_pipeline | RSS 수집 완료: 20건
+[INFO] 2026-08-12 17:04:42 | news_pipeline | 수집 완료: 0건 성공, 20건 중복 스킵
+[INFO] 2026-08-12 17:04:48 | news_pipeline | 정제 완료: 0건 처리, 59건 스킵
+[INFO] 2026-08-12 17:04:58 | news_pipeline | 분류 대상: 0건
+[INFO] 2026-08-12 17:05:07 | news_pipeline | 요약 대상: 10건
+[INFO] 2026-08-12 17:05:09 | news_pipeline | [1/10] ID=42 요약 완료 (250자 → 125자)
+[INFO] 2026-08-12 17:05:11 | news_pipeline | [2/10] ID=43 요약 완료 (250자 → 104자)
+[INFO] 2026-08-12 17:05:14 | news_pipeline | [3/10] ID=44 요약 완료 (250자 → 138자)
+[INFO] 2026-08-12 17:05:15 | news_pipeline | [4/10] ID=57 요약 완료 (250자 → 151자)
+[INFO] 2026-08-12 17:05:18 | news_pipeline | [5/10] ID=58 요약 완료 (250자 → 141자)
+[INFO] 2026-08-12 17:05:21 | news_pipeline | [6/10] ID=59 요약 완료 (250자 → 138자)
+[INFO] 2026-08-12 17:05:23 | news_pipeline | [7/10] ID=45 요약 완료 (249자 → 169자)
+[INFO] 2026-08-12 17:05:25 | news_pipeline | [8/10] ID=46 요약 완료 (249자 → 172자)
+[INFO] 2026-08-12 17:05:27 | news_pipeline | [9/10] ID=47 요약 완료 (250자 → 163자)
+[INFO] 2026-08-12 17:05:29 | news_pipeline | [10/10] ID=48 요약 완료 (250자 → 120자)
+[INFO] 2026-08-12 17:05:29 | news_pipeline | 요약 완료: 10건 성공, 0건 실패
+[INFO] 2026-08-12 17:05:36 | news_pipeline | 감성 분석 대상: 0건
+[INFO] 2026-08-12 17:05:36 | news_pipeline | 감성 분석 완료: 0건 성공, 0건 실패
+[INFO] 2026-08-12 17:05:36 | news_pipeline | 감성 분포 차트 저장: charts/sentiment_distribution.png
+[INFO] 2026-08-12 17:05:47 | news_pipeline | 분석 대상: 59건
+[INFO] 2026-08-12 17:05:47 | news_pipeline | AI 분석 요청 중...
+[INFO] 2026-08-12 17:05:52 | news_pipeline | 분석 완료
+[INFO] 2026-08-12 17:05:59 | news_pipeline | 카테고리별 뉴스 수 차트 저장: charts/category_distribution.png
+[INFO] 2026-08-12 17:05:59 | news_pipeline | 일자별 수집 추이 차트 저장: charts/daily_trend.png
+[INFO] 2026-08-12 17:05:59 | news_pipeline | 리포트 파일 저장: reports/report_20260812_170559.md
+[INFO] 2026-08-12 17:05:59 | news_pipeline | 리포트 생성 완료: reports/report_20260812_170559.md
+[INFO] 2026-08-12 17:06:23 | news_pipeline | CSV 내보내기 완료: exports/news_20260812_170623.csv (51건)
+[INFO] 2026-08-12 17:06:23 | news_pipeline | 내보내기 완료: exports/news_20260812_170623.csv
+[INFO] 2026-08-12 17:06:28 | news_pipeline | Excel 내보내기 완료: exports/news_20260812_170628.xlsx (59건)
+[INFO] 2026-08-12 17:06:28 | news_pipeline | 내보내기 완료: exports/news_20260812_170628.xlsx
+[INFO] 2026-08-12 21:46:26 | news_pipeline | 요약 대상: 1건
+[INFO] 2026-08-12 21:46:27 | news_pipeline | [1/1] ID=49 요약 완료 (250자 → 101자)
+[INFO] 2026-08-12 21:46:27 | news_pipeline | 요약 완료: 1건 성공, 0건 실패
+[INFO] 2026-08-12 21:53:51 | news_pipeline | 요약 대상: 1건
+[INFO] 2026-08-12 21:53:52 | news_pipeline | [1/1] ID=49 요약 완료 (250자 → 72자)
+[INFO] 2026-08-12 21:53:52 | news_pipeline | 요약 완료: 1건 성공, 0건 실패
+[INFO] 2026-08-12 21:57:18 | news_pipeline | 요약 대상: 1건
+[INFO] 2026-08-12 21:57:19 | news_pipeline | [1/1] ID=49 요약 완료 (250자 → 73자)
+[INFO] 2026-08-12 21:57:19 | news_pipeline | 요약 완료: 1건 성공, 0건 실패
+[INFO] 2026-08-12 21:59:26 | news_pipeline | 요약 대상: 1건
+[INFO] 2026-08-12 21:59:27 | news_pipeline | [1/1] ID=49 요약 완료 (250자 → 95자)
+[INFO] 2026-08-12 21:59:27 | news_pipeline | 요약 완료: 1건 성공, 0건 실패
+[INFO] 2026-08-12 22:01:22 | news_pipeline | 요약 대상: 3건
+[INFO] 2026-08-12 22:01:23 | news_pipeline | [1/3] ID=50 요약 완료 (250자 → 145자)
+[INFO] 2026-08-12 22:01:24 | news_pipeline | [2/3] ID=51 요약 완료 (250자 → 198자)
+[INFO] 2026-08-12 22:01:25 | news_pipeline | [3/3] ID=52 요약 완료 (249자 → 143자)
+[INFO] 2026-08-12 22:01:25 | news_pipeline | 요약 완료: 3건 성공, 0건 실패
+[INFO] 2026-08-13 11:57:01 | news_pipeline | 요약 대상: 3건
+[INFO] 2026-08-13 11:57:02 | news_pipeline | [1/3] ID=53 요약 완료 (250자 → 162자)
+[INFO] 2026-08-13 11:57:03 | news_pipeline | [2/3] ID=54 요약 완료 (250자 → 139자)
+[INFO] 2026-08-13 11:57:05 | news_pipeline | [3/3] ID=55 요약 완료 (250자 → 163자)
+[INFO] 2026-08-13 11:57:05 | news_pipeline | 요약 완료: 3건 성공, 0건 실패
+[INFO] 2026-08-13 13:29:44 | news_pipeline | 뉴스 수집 시작: method=rss, limit=20
+[INFO] 2026-08-13 13:29:44 | news_pipeline | RSS 수집 시작: source=etnews_ai, url=http://rss.etnews.com/04046.xml
+[INFO] 2026-08-13 13:29:44 | news_pipeline | RSS 수집 완료: 20건
+[INFO] 2026-08-13 13:29:44 | news_pipeline | 수집 완료: 16건 성공, 4건 중복 스킵
+[INFO] 2026-08-13 13:30:22 | news_pipeline | 정제 완료: 16건 처리, 59건 스킵
+[INFO] 2026-08-13 13:34:01 | news_pipeline | 분류 대상: 16건
+[INFO] 2026-08-13 13:34:02 | news_pipeline | [1/16] ID=60 -> 산업 AI 활용
+[INFO] 2026-08-13 13:34:02 | news_pipeline | [2/16] ID=61 -> AI 인프라·반도체
+[INFO] 2026-08-13 13:34:03 | news_pipeline | [3/16] ID=62 -> 산업 AI 활용
+[INFO] 2026-08-13 13:34:04 | news_pipeline | [4/16] ID=63 -> 생성형AI·LLM
+[INFO] 2026-08-13 13:34:05 | news_pipeline | [5/16] ID=64 -> 산업 AI 활용
+[INFO] 2026-08-13 13:34:06 | news_pipeline | [6/16] ID=65 -> 생성형AI·LLM
+[INFO] 2026-08-13 13:34:06 | news_pipeline | [7/16] ID=66 -> AI 스타트업·투자
+[INFO] 2026-08-13 13:34:08 | news_pipeline | [8/16] ID=67 -> AI 보안·윤리
+[INFO] 2026-08-13 13:34:09 | news_pipeline | [9/16] ID=68 -> 산업 AI 활용
+[INFO] 2026-08-13 13:34:11 | news_pipeline | [10/16] ID=69 -> 산업 AI 활용
+[INFO] 2026-08-13 13:34:12 | news_pipeline | [11/16] ID=70 -> 산업 AI 활용
+[INFO] 2026-08-13 13:34:13 | news_pipeline | [12/16] ID=71 -> AI 스타트업·투자
+[INFO] 2026-08-13 13:34:13 | news_pipeline | [13/16] ID=72 -> 생성형AI·LLM
+[INFO] 2026-08-13 13:34:14 | news_pipeline | [14/16] ID=73 -> 생성형AI·LLM
+[INFO] 2026-08-13 13:34:15 | news_pipeline | [15/16] ID=74 -> 산업 AI 활용
+[INFO] 2026-08-13 13:34:15 | news_pipeline | [16/16] ID=75 -> 산업 AI 활용
+[INFO] 2026-08-13 13:35:03 | news_pipeline | 요약 대상: 17건
+[INFO] 2026-08-13 13:35:04 | news_pipeline | [1/17] ID=60 요약 완료 (249자 → 172자)
+[INFO] 2026-08-13 13:35:07 | news_pipeline | [2/17] ID=61 요약 완료 (250자 → 108자)
+[INFO] 2026-08-13 13:35:08 | news_pipeline | [3/17] ID=62 요약 완료 (250자 → 131자)
+[INFO] 2026-08-13 13:35:09 | news_pipeline | [4/17] ID=63 요약 완료 (250자 → 202자)
+[INFO] 2026-08-13 13:35:10 | news_pipeline | [5/17] ID=64 요약 완료 (250자 → 185자)
+[INFO] 2026-08-13 13:35:11 | news_pipeline | [6/17] ID=65 요약 완료 (250자 → 186자)
+[INFO] 2026-08-13 13:35:12 | news_pipeline | [7/17] ID=66 요약 완료 (249자 → 126자)
+[INFO] 2026-08-13 13:35:13 | news_pipeline | [8/17] ID=67 요약 완료 (249자 → 165자)
+[INFO] 2026-08-13 13:35:14 | news_pipeline | [9/17] ID=68 요약 완료 (250자 → 170자)
+[INFO] 2026-08-13 13:35:15 | news_pipeline | [10/17] ID=69 요약 완료 (250자 → 189자)
+[INFO] 2026-08-13 13:35:16 | news_pipeline | [11/17] ID=70 요약 완료 (249자 → 121자)
+[INFO] 2026-08-13 13:35:17 | news_pipeline | [12/17] ID=71 요약 완료 (250자 → 124자)
+[INFO] 2026-08-13 13:35:18 | news_pipeline | [13/17] ID=72 요약 완료 (250자 → 174자)
+[INFO] 2026-08-13 13:35:19 | news_pipeline | [14/17] ID=73 요약 완료 (250자 → 156자)
+[INFO] 2026-08-13 13:35:20 | news_pipeline | [15/17] ID=74 요약 완료 (249자 → 143자)
+[INFO] 2026-08-13 13:35:21 | news_pipeline | [16/17] ID=75 요약 완료 (249자 → 159자)
+[INFO] 2026-08-13 13:35:22 | news_pipeline | [17/17] ID=56 요약 완료 (250자 → 149자)
+[INFO] 2026-08-13 13:35:22 | news_pipeline | 요약 완료: 17건 성공, 0건 실패
+[INFO] 2026-08-13 13:35:59 | news_pipeline | 감성 분석 대상: 16건
+[INFO] 2026-08-13 13:36:00 | news_pipeline | [1/16] ID=60 -> 긍정
+[INFO] 2026-08-13 13:36:01 | news_pipeline | [2/16] ID=61 -> 긍정
+[INFO] 2026-08-13 13:36:01 | news_pipeline | [3/16] ID=62 -> 긍정
+[INFO] 2026-08-13 13:36:02 | news_pipeline | [4/16] ID=63 -> 긍정
+[INFO] 2026-08-13 13:36:03 | news_pipeline | [5/16] ID=64 -> 긍정
+[INFO] 2026-08-13 13:36:03 | news_pipeline | [6/16] ID=65 -> 중립
+[INFO] 2026-08-13 13:36:04 | news_pipeline | [7/16] ID=66 -> 긍정
+[INFO] 2026-08-13 13:36:06 | news_pipeline | [8/16] ID=67 -> 긍정
+[INFO] 2026-08-13 13:36:07 | news_pipeline | [9/16] ID=68 -> 긍정
+[INFO] 2026-08-13 13:36:08 | news_pipeline | [10/16] ID=69 -> 중립
+[INFO] 2026-08-13 13:36:08 | news_pipeline | [11/16] ID=70 -> 중립
+[INFO] 2026-08-13 13:36:09 | news_pipeline | [12/16] ID=71 -> 긍정
+[INFO] 2026-08-13 13:36:10 | news_pipeline | [13/16] ID=72 -> 중립
+[INFO] 2026-08-13 13:36:11 | news_pipeline | [14/16] ID=73 -> 긍정
+[INFO] 2026-08-13 13:36:11 | news_pipeline | [15/16] ID=74 -> 긍정
+[INFO] 2026-08-13 13:36:12 | news_pipeline | [16/16] ID=75 -> 긍정
+[INFO] 2026-08-13 13:36:12 | news_pipeline | 감성 분석 완료: 16건 성공, 0건 실패
+[INFO] 2026-08-13 13:36:14 | news_pipeline | 감성 분포 차트 저장: charts/sentiment_distribution.png
+[INFO] 2026-08-13 13:36:50 | news_pipeline | 분석 대상: 75건
+[INFO] 2026-08-13 13:36:50 | news_pipeline | AI 분석 요청 중...
+[INFO] 2026-08-13 13:36:53 | news_pipeline | 분석 완료
+[INFO] 2026-08-13 13:38:02 | news_pipeline | 카테고리별 뉴스 수 차트 저장: charts/category_distribution.png
+[INFO] 2026-08-13 13:38:02 | news_pipeline | 일자별 수집 추이 차트 저장: charts/daily_trend.png
+[INFO] 2026-08-13 13:38:02 | news_pipeline | 리포트 파일 저장: reports/report_20260813_133802.md
+[INFO] 2026-08-13 13:38:02 | news_pipeline | 리포트 생성 완료: reports/report_20260813_133802.md
+[INFO] 2026-08-13 13:38:43 | news_pipeline | CSV 내보내기 완료: exports/news_20260813_133843.csv (75건)
+[INFO] 2026-08-13 13:38:43 | news_pipeline | 내보내기 완료: exports/news_20260813_133843.csv
+[INFO] 2026-08-13 13:39:28 | news_pipeline | Excel 내보내기 완료: exports/news_20260813_133928.xlsx (75건)
+[INFO] 2026-08-13 13:39:28 | news_pipeline | 내보내기 완료: exports/news_20260813_133928.xlsx
