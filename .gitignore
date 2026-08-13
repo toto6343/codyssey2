@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/*.db
+charts/*.png
+reports/*.txt
+reports/*.md
+exports/*.csv
+exports/*.jsonl
+exports/*.xlsx
+logs/*.log
