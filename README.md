@@ -461,6 +461,7 @@ GitHub Projects 보드로 마일스톤 4단계에 걸쳐 이슈 기반으로 작
 
 - Issues: https://github.com/codyssey2/codyssey_a2_2/issues
 - Milestones: https://github.com/codyssey2/codyssey_a2_2/milestones
+- Project Board: https://github.com/orgs/codyssey2/projects/5
 
 | 마일스톤 | 목표 | 상태 |
 |---|---|---|
@@ -471,6 +472,74 @@ GitHub Projects 보드로 마일스톤 4단계에 걸쳐 이슈 기반으로 작
 
 라벨은 `module:*`(담당 모듈), `priority:*`(우선순위) 체계로 관리했으며, 이슈별 완료 기준을
 체크리스트로 명시해 진행 상황을 추적했습니다.
+
+### 11.1 팀원별 역할
+
+| 이름 | 담당 업무 |
+|---|---|
+| 김우혁 | 프로젝트 구조 설계, GitHub Issue/Projects 관리, SETUP·CLEAN·EXPORT·CLI·BONUS 일부 개발 및 전체 통합 테스트 |
+| 최주현 | RSS/뉴스 API 연동, 크롤링, Timeout 및 에러 처리 |
+| 서준용 | AI 요약 프롬프트, `summarize` 커맨드, 재시도/Skip, 감성 분석, README |
+| 이원규 | 트렌드·키워드·시사점 분석, Matplotlib 시각화, 품질지표·TOP N·리포트 생성 |
+
+영역별로 다시 정리하면 다음과 같습니다.
+
+| 영역 | 담당 | 주요 업무 |
+|---|---|---|
+| 프로젝트 관리 | 김우혁 | 개발 범위 정의, Issue 설계, 업무 배분, 칸반 관리, 통합 테스트 |
+| SETUP | 김우혁 | `config.json` 스키마, SQLite 스키마, logging 모듈 |
+| FETCH | 최주현 | RSS/뉴스 API, 크롤링, Timeout/에러 처리 |
+| CLEAN | 김우혁 | 텍스트 정규화, 필수 필드 검증, 날짜 통일, 결측값, 중복 처리 |
+| AI 요약 | 서준용 | 요약 프롬프트, `summarize`, 재시도/Skip |
+| AI 분석 | 이원규 | 트렌드·키워드·시사점 분석 |
+| VIZ | 이원규 | Matplotlib 차트 2종 |
+| REPORT | 이원규 | 품질지표, TOP N, 리포트 |
+| EXPORT | 김우혁 | CSV/JSONL/Excel Export |
+| CLI | 김우혁 | argparse 서브커맨드 통합 테스트 |
+| BONUS | 김우혁 / 서준용 | `list/show`, cron 문서화 / 감성 분석 |
+| DOC | 서준용 | README 정리 |
+
+### 11.2 김우혁 담당 업무 상세 (Project Leader · Backend / Data Pipeline)
+
+프로젝트 리더로서 AI 뉴스 트렌드 파이프라인의 전체 개발 범위를 설계하고 GitHub Issues 및
+Projects를 활용해 업무를 세분화·배분·관리했습니다. 또한 데이터 파이프라인의 기반이 되는
+설정·DB·전처리부터 결과 Export와 CLI 통합 테스트까지 직접 구현했습니다.
+
+**1) 프로젝트 설계 및 개발 관리**
+- 전체 기능을 `SETUP → FETCH → CLEAN → AI → VIZ → REPORT → EXPORT → CLI` 단계로 구조화
+- 기능 단위로 GitHub Issue를 작성하여 총 20개 작업으로 세분화
+- GitHub Projects 칸반 보드를 구성하고 작업 상태 및 진행 상황 관리
+- 팀원별 담당 업무 배분 및 작업 진행 상황 관리
+- 기능 간 의존성을 고려한 개발 순서 및 통합 과정 관리, 개별 기능 구현 이후 전체 파이프라인 통합 및 테스트 관리
+
+**2) 프로젝트 초기 구조 설계 — SETUP** (담당 Issue #1~#3)
+- `config.json` 스키마 설계, SQLite 데이터베이스 스키마 설계, 프로젝트 전반의 logging 모듈 구성
+- 애플리케이션 설정과 데이터 저장 구조를 정의하여 이후 데이터 파이프라인 개발의 기반 구축
+
+**3) 뉴스 데이터 전처리 — CLEAN** (담당 Issue #7~#9)
+- 뉴스 텍스트 정규화 및 필수 필드 검증, 날짜 형식 표준화 및 결측값 처리
+- 중복 뉴스 데이터 처리 정책 설계 및 `skip`/`upsert` 방식의 중복 처리 기준 적용
+- 수집 단계에서 들어오는 서로 다른 형태의 뉴스 데이터를 분석 가능한 형태로 표준화
+
+**4) 결과 데이터 Export — EXPORT** (담당 Issue #15)
+- 분석 결과를 CSV, JSONL, Excel 형식으로 Export할 수 있도록 구현
+- 사용 목적에 따라 다양한 형태의 결과 데이터를 활용할 수 있도록 출력 형식 지원
+
+**5) CLI 통합 테스트 — CLI** (담당 Issue #16)
+- argparse 기반 서브커맨드 통합 테스트
+- 데이터 수집 → 전처리 → 분석 → 결과 생성 과정의 CLI 실행 흐름 검증
+
+**6) 확장 기능 — BONUS** (담당 Issue #17, #19)
+- `list`/`show` 조회 커맨드 구현
+- cron 기반 자동 실행을 위한 스케줄링 문서화
+
+**핵심 기여**
+- 20개 Issue 기반의 작업 구조 설계 및 GitHub Projects 칸반 관리
+- 프로젝트 초기 구조 및 데이터 저장 구조 설계
+- 뉴스 데이터 전처리 파이프라인 구현
+- CSV/JSONL/Excel Export 기능 구현
+- CLI 통합 테스트 및 전체 파이프라인 검증
+- 팀원별 개발 영역을 조율하고 개별 기능을 최종 결과물로 통합
 
 ## 12. 구현 범위 체크리스트
 
